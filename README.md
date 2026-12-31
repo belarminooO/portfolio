@@ -1,54 +1,138 @@
-# Portfolio Pessoal
+<a id="readme-top"></a>
 
-Portfolio responsivo de Belarmino Sacate, criado para apresentar perfil, competências e projetos de front-end.
-
-<a href="./docs/media/preview.png">
-  <img src="./docs/media/preview.png" alt="Pré-visualização do Portfolio Pessoal" width="900" />
-</a>
-
----
-
-## Conteúdo
-
-- Apresentação profissional e resumo de competências.
-- Secção de projetos com ligações para os respetivos repositórios.
-- Contactos para email, LinkedIn e GitHub.
-- Navegação por âncoras e design responsivo.
-
----
-
-## O que aprofundei
-
-- Estruturação de uma página pessoal com secções semânticas e navegação por âncoras.
-- Organização de projetos em cartões e apresentação clara das tecnologias usadas.
-- Criação de uma experiência responsiva e de ligações externas consistentes para GitHub e LinkedIn.
-
----
-
-## Tecnologias
-
+<!-- PROJECT HEADER -->
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+  <h1 align="center">Personal Portfolio</h1>
+  <p align="center">
+    A responsive personal website presenting my profile, skills and web development projects.
+    <br />
+    <br />
+    <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/belarminooO/portfolio/issues">Report Bug</a>
+    &middot;
+    <a href="https://github.com/belarminooO/portfolio/issues">Request Feature</a>
+  </p>
 </div>
 
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">About The Project</a>
+      <ul>
+        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#features">Features</a></li>
+      </ul>
+    </li>
+    <li><a href="#lessons-learned">Lessons Learned</a></li>
+    <li><a href="#getting-started">Getting Started</a></li>
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
+
 ---
 
-## Como executar
+<!-- ABOUT THE PROJECT -->
+## About The Project
 
-Abra `index.html` no navegador. Não requer instalação.
+<div align="center">
+  <a href="./docs/media/preview.png">
+    <img src="./docs/media/preview.png" alt="Personal Portfolio preview" width="900" />
+  </a>
+</div>
+
+This is my **personal portfolio**, a single-page website built from scratch with HTML and CSS. It introduces who I am, what I am studying and the projects I have been building along the way.
+
+The website content is written in Portuguese.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Built With
+
+* [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Features
+
+* **Project Gallery**: Eleven project cards with a preview, a short description, the technologies used and a link to the code.
+* **About Section**: A short professional summary with my background and current goals.
+* **Anchor Navigation**: A sticky navigation bar with smooth scrolling between sections.
+* **Responsive Layout**: The project grid and the navigation adapt to smaller screens through media queries.
+* **Direct Contact**: Links to my email, LinkedIn and GitHub.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ---
 
-## Contactos
+<!-- LESSONS LEARNED -->
+## Lessons Learned
 
-<a href="https://www.linkedin.com/in/belarmino-sacate-1b830037b/">
-  <img align="center" alt="LinkedIn" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" />
-  LinkedIn Profile
-</a>
-<br>
-<br>
-<a href="mailto:belarmino.s.bs@gmail.com">
-  <img align="center" alt="Gmail" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" />
-  belarmino.s.bs@gmail.com
-</a>
+* **Semantic HTML**: Structuring a full page with `nav`, `main`, `section`, `article` and `footer`.
+* **CSS Grid and Flexbox**: Combining both to build a consistent card gallery.
+* **Image Consistency**: Using `aspect-ratio` and `object-fit` to align previews with different dimensions.
+* **Responsive Design**: Adapting spacing, typography and columns with media queries.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- GETTING STARTED -->
+## Getting Started
+
+### Prerequisites
+
+* Any modern web browser. There are no dependencies to install.
+
+### Installation & Running Locally
+
+1. **Clone the repository**:
+   ```sh
+   git clone https://github.com/belarminooO/portfolio.git
+   ```
+
+2. **Navigate to the project directory**:
+   ```sh
+   cd portfolio
+   ```
+
+3. **Open the project**: open `index.html` in your browser.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- USAGE -->
+## Usage
+
+1. Use the navigation bar to jump between the sections.
+2. Browse the project cards and follow a link to see the code.
+3. Use the contact section to reach me by email or LinkedIn.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- CONTACT -->
+## Contact
+
+Belarmino Sacate - [LinkedIn Profile](https://www.linkedin.com/in/belarmino-sacate-1b830037b/) - [GitHub Profile](https://github.com/belarminooO)
+
+Project Link: [https://github.com/belarminooO/portfolio](https://github.com/belarminooO/portfolio)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* **Google Fonts** - For the Roboto typeface.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
