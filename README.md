@@ -40,13 +40,15 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-<div align="center">
-  <a href="./docs/media/preview.png">
-    <img src="./docs/media/preview.png" alt="Personal Portfolio preview" width="900" />
-  </a>
-</div>
-
 This is my **personal portfolio**, a single-page website built from scratch with HTML and CSS. It introduces who I am, what I am studying and the projects I have been building along the way.
+
+The page is organised for someone with little time: a short introduction, a summary of my background, a gallery with the projects and a direct contact. It uses no framework or template, so the layout, the cards and the responsive rules were all written by hand.
+
+<div align="center">
+  <a href="./docs/media/demo.mp4"><img src="./docs/media/demo.webp" alt="Personal Portfolio" width="800"></a>
+  <br>
+  <a href="./docs/media/demo.mp4"><strong>Watch the video demo »</strong></a>
+</div>
 
 The website content is written in Portuguese.
 
@@ -66,6 +68,24 @@ The website content is written in Portuguese.
 * **Anchor Navigation**: A sticky navigation bar with smooth scrolling between sections.
 * **Responsive Layout**: The project grid and the navigation adapt to smaller screens through media queries.
 * **Direct Contact**: Links to my email, LinkedIn and GitHub.
+
+<div align="center">
+  <img src="./docs/media/about.png" alt="About section" width="800">
+  <br>
+  <em>About section</em>
+</div>
+
+<div align="center">
+  <img src="./docs/media/projects.png" alt="Project gallery" width="640">
+  <br>
+  <em>Project gallery</em>
+</div>
+
+<div align="center">
+  <img src="./docs/media/mobile.png" alt="On a phone" width="260">
+  <br>
+  <em>On a phone</em>
+</div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
